@@ -48,3 +48,7 @@
     </li>
   </ul>
 </span>
+
+### Running
+
+To run the calculator, `npx live-server .`.
